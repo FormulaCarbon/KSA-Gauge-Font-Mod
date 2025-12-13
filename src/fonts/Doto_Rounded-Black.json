@@ -1,0 +1,8 @@
+{
+    "alphanumerics" : [1.0, 1.0],
+    "dot": [0.5, 0.5],
+    "dash" : [1.0, 1.0],
+    "slash": [1.0, 1.0],
+    "padding": 0.050,
+    "pxrange": 15
+}
